@@ -56,7 +56,11 @@ pip = use_extension("@rules_python//python/extensions:pip.bzl", "pip")
 [
     pip.parse(
         extra_pip_args = [
-            "--find-links=https://storage.googleapis.com/axlearn-wheels/wheels.html",
+            "--find-links=" + (
+                "https://storage.googleapis.com/axlearn-wheels/py3.15/wheels.html"
+                if version == "3.15"
+                else "https://storage.googleapis.com/axlearn-wheels/wheels.html"
+            ),
         ],
         hub_name = "pypi",
         python_version = version,

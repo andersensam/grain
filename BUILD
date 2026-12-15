@@ -49,7 +49,7 @@ compile_pip_requirements_3_14(
 compile_pip_requirements_3_15(
     name = "requirements_3_15",
     extra_args = [
-        "--find-links=https://storage.googleapis.com/axlearn-wheels/wheels.html",
+        "--find-links=https://storage.googleapis.com/axlearn-wheels/py3.15/wheels.html",
     ],
     requirements_in = "test_requirements.in",
     requirements_txt = "test_requirements_lock_3_15.txt",
